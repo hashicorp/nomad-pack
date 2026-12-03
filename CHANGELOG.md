@@ -2,6 +2,7 @@
 
 SECURITY:
 * build: Update go.opentelemetry.io/otel/sdk to v1.47.0 to address CVE-2026-128085 [[GH-959](https://github.com/hashicorp/nomad-pack/pull/959)]
+* build: Update github.com/opencontainers/runc to v1.5.3 to address CVE-2026-119101 [[GH-959](https://github.com/hashicorp/nomad-pack/pull/959)]
 
 IMPROVEMENTS:
 * build: Update Nomad to 2.0.7 [[GH-944](https://github.com/hashicorp/nomad-pack/pull/944)]
