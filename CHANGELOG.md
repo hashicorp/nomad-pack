@@ -1,5 +1,8 @@
 ## UNRELEASED
 
+SECURITY:
+* build: Update go.opentelemetry.io/otel/sdk to v1.47.0 to address CVE-2026-128085 [[GH-959](https://github.com/hashicorp/nomad-pack/pull/959)]
+
 IMPROVEMENTS:
 * build: Update Nomad to 2.0.7 [[GH-944](https://github.com/hashicorp/nomad-pack/pull/944)]
 * build: Update Go version to 1.27.1 [[GH-939](https://github.com/hashicorp/nomad-pack/pull/939)]
